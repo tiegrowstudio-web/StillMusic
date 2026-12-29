@@ -2,7 +2,7 @@
 
 静刻是一款 Android 音乐播放器，支持本地音乐和网易云音乐。听歌时，让曲绘和歌词铺满屏幕。想分享时，把喜欢的那一句装进 CD 盒。
 
-**[下载 Android 版 1.3.263](https://github.com/tiegrowstudio-web/StillMusic/releases/download/v1.3.263/StillMusic-1.3.263-release.apk)**　　[版本说明](https://github.com/tiegrowstudio-web/StillMusic/releases/tag/v1.3.263)　　适用于 Android 8.0 及以上
+**[下载 Android 版 1.3.264](https://github.com/tiegrowstudio-web/StillMusic/releases/download/v1.3.264/StillMusic-1.3.264-release.apk)**　　[版本说明](https://github.com/tiegrowstudio-web/StillMusic/releases/tag/v1.3.264)　　适用于 Android 8.0 及以上
 
 <p align="center">
   <img src="images/cd-da-feng-chui-closed.png" width="540" alt="草东没有派对《大风吹》竖版分享图，闭合的透明 CD 盒放在纸面上">
