@@ -4,13 +4,16 @@
 
 **[下载 Android 版 1.3.263](https://github.com/tiegrowstudio-web/StillMusic/releases/download/v1.3.263/StillMusic-1.3.263-release.apk)**　　[版本说明](https://github.com/tiegrowstudio-web/StillMusic/releases/tag/v1.3.263)　　适用于 Android 8.0 及以上
 
-![草东没有派对《大风吹》在静刻中制作的 CD 盒](images/cd-da-feng-chui.webp)
-
-<p align="center"><sub>草东没有派对《大风吹》，使用静刻 CD 盒导出</sub></p>
+<p align="center">
+  <img src="images/cd-da-feng-chui-closed.png" width="540" alt="草东没有派对《大风吹》竖版分享图，闭合的透明 CD 盒放在纸面上">
+  <br><sub>草东没有派对《大风吹》，使用静刻 CD 盒导出</sub>
+</p>
 
 ## 做一盒自己的 CD
 
 从播放页右上角进入分享，选一个预设。打开盒盖，让光落在碟片上，或是合上盒盖，贴一张条码。纸张的褶皱、塑料上的细划痕和角落里的积灰，都可以自己调。
+
+![草东没有派对《大风吹》横版分享图，展开的 CD 盒与碟片反光](images/cd-da-feng-chui.webp)
 
 <p align="center">
   <img src="images/cd-count-to-three.webp" width="49%" alt="《Count to Three》展开的 CD 盒，橙色网点印刷与半幅碟面">
